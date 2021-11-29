@@ -1,6 +1,6 @@
-### Easy-DJS-Bot createCommand function
+`Easy-DJS-Bot createCommand function`
 
-# _This module is just simplifying the djs coding so discord.js is needed to code._
+_This module is just simplifying the djs coding so discord.js is needed to code._
 
 
 ##  How to create a command?
