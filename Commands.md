@@ -13,28 +13,20 @@ Example to code a simple !ping command
 const bot = require('easy-djs');
 const token = 'PUT YOUR DISCORD BOT TOKEN HERE';
 
+bot.setPrefix('!')
+
 bot.createCommad({
-  prefix: '!',
   name: 'ping',
   reply: 'Pong!',
   ping: true,
   permissions: false,
   execute: false
-});
-```
-The value for the prefix can be defined for all commands or just be a constant like this:
-
-```js
-const prefix = '!'
-
-bot.createCommand({
-  prefix: prefix
-// The rest of the code...
+}, true);
 ```
 
 For the value ping, set to true to ping the user that used the command or set to false for just send a message in the channel.
 
-You can create many commands BUT **_ALL COMMANDS NAME MUST BE UNIQUE_**!
+You can create many commands BUT **_ALL COMMANDS NAME MUST BE UNIQUE_ and NO SPACE IN THE PREFIX OR THE COMMAND**!
 
 At the end of your code, write this line of code to start the bot. A message will be printed in the console that the bot has been started.
 ```js
@@ -46,13 +38,12 @@ bot.start(token)
 You can assign permissions to specific commands like this:
 ```js
 bot.createCommad({
-  prefix: '!',
   name: 'ping',
   reply: 'Pong!',
   ping: true,
   permissions: ['ADMINISTRATOR', 'MANAGE_GUILD'],
   execute: false
-});
+}, true);
 ```
 NOTE: All the permissions you can use here are here:
 ***
