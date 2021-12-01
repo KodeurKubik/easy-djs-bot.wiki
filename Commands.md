@@ -11,9 +11,9 @@ Example to code a simple !ping command
 
 ```js
 const bot = require('easy-djs');
-const token = 'PUT YOUR DISCORD BOT TOKEN HERE';
 
 bot.setPrefix('!')
+bot.setToken('PUT YOUR DISCORD BOT TOKEN HERE');
 
 bot.createCommad({
   name: 'ping',
@@ -30,7 +30,7 @@ You can create many commands BUT **_ALL COMMANDS NAME MUST BE UNIQUE_ and NO SPA
 
 At the end of your code, write this line of code to start the bot. A message will be printed in the console that the bot has been started.
 ```js
-bot.start(token)
+bot.waitForCommand()
 ```
 
 ## Customise Commands with Permissions
