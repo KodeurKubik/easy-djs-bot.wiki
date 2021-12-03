@@ -76,3 +76,31 @@ NOTE: All the permissions you can use here are here:
  * * `MANAGE_WEBHOOKS`
  * * `MANAGE_EMOJIS`
 ***
+
+## Play with the `pause()` and `unpause()` functions
+
+The bot can be paused with the function
+```js
+bot.pause()
+```
+
+You can create commands that ignore the pause. Here is an example code to put before the `waitForCommand()` function
+```js
+bot.createCommand({
+    name: "pause",
+    reply: "The bot is now sleeping! Use the _!unpause_ command to unpause the bot",
+    ping: true,
+    permissions: ["ADMINISTRATOR"],
+    execute: bot.pause
+}, true);
+bot.createCommand({
+    name: "unpause",
+    reply: "The bot is now unpaused!",
+    ping: true,
+    permissions: ["ADMINISTRATOR"],
+    execute: bot.unpause,
+    ignorePause: true
+}, true);
+```
+In the `execute: ...` field, you can put a function from the bot like the `pause()` function.
+In the `createCommand()` function, the argument `ignorePause: ...` is not required (optional).
