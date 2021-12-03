@@ -1,6 +1,3 @@
-_This module is just simplifying the djs coding so discord.js is needed to code._
-
-
 `Easy-DJS-Bot createCommand function`
 
 ##  How to create a command?
@@ -10,7 +7,7 @@ A command need a prefix, a name, a reply, permissions, and an action to do. Yes 
 Example to code a simple !ping command
 
 ```js
-const bot = require('easy-djs');
+const bot = require('easy-djs-bot');
 
 bot.setPrefix('!')
 bot.setToken('PUT YOUR DISCORD BOT TOKEN HERE');
