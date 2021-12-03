@@ -15,10 +15,23 @@ const bot = require('easy-djs');
 bot.setPrefix('!')
 bot.setToken('PUT YOUR DISCORD BOT TOKEN HERE');
 
+bot.setHelpCategory([
+    {
+        name: "🌀 Other",
+        value: "All commands without category"
+    },
+    {
+        name: "🚷 Admin",
+        value: "Commands for Admins"
+    }
+])
+
 bot.createCommad({
   name: 'ping',
   reply: 'Pong!',
+  category: "🌀 Other",
   ping: true,
+  description: "Ping the bot!",
   permissions: false,
   execute: false
 }, true);
@@ -39,8 +52,9 @@ You can assign permissions to specific commands like this:
 ```js
 bot.createCommad({
   name: 'ping',
-  reply: 'Pong!',
+  category: "🌀 Other",
   ping: true,
+  description: "Ping the bot!",
   permissions: ['ADMINISTRATOR', 'MANAGE_GUILD'],
   execute: false
 }, true);
@@ -89,14 +103,18 @@ You can create commands that ignore the pause. Here is an example code to put be
 bot.createCommand({
     name: "pause",
     reply: "The bot is now sleeping! Use the _!unpause_ command to unpause the bot",
+    category: "🚷 Admin",
     ping: true,
+    description: "Pause the bot.",
     permissions: ["ADMINISTRATOR"],
     execute: bot.pause
 }, true);
 bot.createCommand({
     name: "unpause",
     reply: "The bot is now unpaused!",
+    category: "🚷 Admin",
     ping: true,
+    description: "Unpause the bot.",
     permissions: ["ADMINISTRATOR"],
     execute: bot.unpause,
     ignorePause: true
