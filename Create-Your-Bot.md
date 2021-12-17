@@ -2,7 +2,7 @@
 
 In this tutorial, you will see how to create a Discord Bot.
 
-# First Step: Go on the Discord Dev Website
+# Create your Bot
 - Go on this link : https://discord.com/developers/applications/
 - Log in
 - Click on the button "New Application" and enter a name
