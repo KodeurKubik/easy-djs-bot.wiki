@@ -89,3 +89,4 @@ bot.createCommand({
 ```
 In the `execute: ...` field, you can put a function from the bot like the `pause()` function.
 In the `createCommand()` function, the argument `ignorePause: ...` is not required (optional).
+(Provide the function in the `execute:` field but without the () at the end like this: `execute: function`)
